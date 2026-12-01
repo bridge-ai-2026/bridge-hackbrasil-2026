@@ -1,0 +1,105 @@
+[
+  [
+    "open",
+    "Permanência estudantil",
+    [
+      "Uma atividade de laboratório ficou para trás.",
+      "Foi uma dificuldade de conteúdo, um conflito de horário ou um problema de transporte?",
+      "Antes de oferecer ajuda, a coordenação precisa entender o que aconteceu."
+    ]
+  ],
+  [
+    "overview",
+    "Mesa de acompanhamento",
+    [
+      "A Bridge organiza esse trabalho.",
+      "Nesta demonstração, a coordenação acadêmica acompanha uma turma fictícia do Instituto Horizonte.",
+      "A mesa reúne a fila de casos e mostra a próxima decisão em cada acompanhamento."
+    ]
+  ],
+  [
+    "import",
+    "Importação da turma",
+    [
+      "Vamos carregar uma turma sintética com seis registros.",
+      "O arquivo traz um identificador fictício, os dias de atraso, as atividades pendentes e a barreira declarada.",
+      "Cinco registros entram em triagem. Um registro sem sinal fica disponível em um filtro próprio."
+    ]
+  ],
+  [
+    "priority",
+    "Priorização explicável",
+    [
+      "No primeiro caso, são quatorze dias de atraso e três atividades pendentes.",
+      "A barreira informada é transporte.",
+      "A regra soma quatro pontos. A coordenação pode conferir os motivos antes de decidir."
+    ]
+  ],
+  [
+    "approve",
+    "Decisão humana",
+    [
+      "Aqui, a coordenação decide abrir o acompanhamento.",
+      "A prioridade ajuda a ordenar a fila. A decisão fica com a pessoa que analisa o caso.",
+      "A aprovação habilita a escolha de uma equipe responsável."
+    ]
+  ],
+  [
+    "assign",
+    "Responsabilidade",
+    [
+      "Vamos atribuir o caso à equipe um.",
+      "O responsável e a etapa ficam registrados para o próximo atendimento continuar de onde o anterior parou."
+    ]
+  ],
+  [
+    "offer",
+    "Oferta de apoio",
+    [
+      "Como a barreira é de deslocamento, a equipe registra uma oferta de apoio ao transporte.",
+      "Fazer a oferta ainda deixa uma pergunta em aberto. O estudante aceitou o apoio?"
+    ]
+  ],
+  [
+    "reply",
+    "Retorno",
+    [
+      "Neste exemplo, o retorno foi positivo. A equipe registra que o estudante aceitou a oferta.",
+      "Também é possível registrar uma recusa ou a ausência de resposta."
+    ]
+  ],
+  [
+    "close",
+    "Encerramento",
+    [
+      "Com o retorno registrado, a equipe encerra o caso. O indicador de encerrados reflete a decisão.",
+      "Os outros cinco registros da turma continuam disponíveis nos filtros da mesa."
+    ]
+  ],
+  [
+    "history",
+    "Histórico do caso",
+    [
+      "No histórico, a coordenação confere a sequência das etapas, desde a importação até o encerramento.",
+      "Esse registro permite revisar a decisão e entender que apoio foi oferecido."
+    ]
+  ],
+  [
+    "export",
+    "Auditoria exportável",
+    [
+      "Agora exportamos a auditoria. Este arquivo vem da execução que acabamos de acompanhar.",
+      "Cada evento identifica o caso, a ação e a mudança de estado.",
+      "A sequência pode ser verificada fora da mesa."
+    ]
+  ],
+  [
+    "end",
+    "Encerramento do vídeo",
+    [
+      "A coordenação vê quem precisa de atenção. A equipe sabe qual é a próxima ação.",
+      "O histórico preserva o que foi feito.",
+      "Bridge. Permanência estudantil, do sinal ao apoio."
+    ]
+  ]
+]

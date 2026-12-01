@@ -6,6 +6,8 @@
 
 Acesse a [demonstração da competição](https://bridge-ai-2026.github.io/bridge-hackbrasil-2026/). Importe a turma sintética, abra um caso e leia o motivo de sua prioridade. Experimente os dois caminhos de revisão. A aprovação permite atribuir a tarefa, simular uma oferta de apoio, registrar o retorno e encerrar o caso. A recusa encerra a proposta e identifica o revisor no histórico. Confira a trilha e exporte os registros.
 
+Assista ao [vídeo demonstrativo de 2 min 55 s](https://bridge-ai-2026.github.io/bridge-hackbrasil-2026/video.html), narrado e legendado em português.
+
 ## Executar localmente
 
 Requer Node.js 22 ou posterior e um navegador moderno. O projeto usa os módulos nativos do Node.js e do navegador.
