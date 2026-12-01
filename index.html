@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#153e31">
+  <title>Bridge · Permanência estudantil</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#mesa">Ir para a mesa de acompanhamento</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Bridge</span></div>
+      <span class="mast-divider"></span><span class="mast-product">Permanência estudantil</span>
+      <div class="institution"><span class="signal"></span>Instituto Horizonte<span class="org-mark" aria-hidden="true">IH</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="overview" aria-labelledby="heading">
+      <div class="overview-copy"><div class="eyebrow"><span class="dash"></span> Coordenação acadêmica</div><h1 id="heading">Mesa de acompanhamento</h1><p>Organize o apoio a estudantes com atividades de laboratório pendentes.</p></div>
+      <div class="stats" aria-label="Indicadores da turma">
+        <div><strong id="n-all">0</strong><span>Casos</span></div>
+        <div><strong id="n-queue">0</strong><span>Em triagem</span></div>
+        <div><strong id="n-done">0</strong><span>Encerrados</span></div>
+      </div>
+    </section>
+    <section class="import-strip" aria-label="Importação de turma">
+      <div class="strip-icon" aria-hidden="true">⇥</div>
+      <div class="strip-copy"><strong>Turma de laboratório</strong><span id="source-note">Amostra CSV com seis registros fictícios.</span></div>
+      <div class="strip-actions"><button class="btn soft" id="import-sample" type="button">Importar turma sintética</button><button class="btn quiet" id="open-csv" type="button">Importar CSV</button></div>
+    </section>
+    <div id="feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+    <section class="desk" id="mesa" aria-label="Mesa de acompanhamento">
+      <aside class="panel queue-panel">
+        <div class="queue-head"><div class="panel-title"><span class="section-pip" aria-hidden="true"></span><h2>Fila de casos</h2></div><span class="count" id="queue-count">0</span></div>
+        <label class="filter"><span>Exibir</span><select id="filter"><option value="all">Todos os casos</option><option value="triagem">Em triagem</option><option value="progress">Em acompanhamento</option><option value="finished">Finalizados</option><option value="sem_sinal">Registros sem sinal</option></select></label>
+        <div id="case-list" class="case-list"></div>
+      </aside>
+      <article class="panel workspace" id="case-panel" aria-label="Detalhes do caso"></article>
+    </section>
+    <footer><span>Bridge <span class="footer-dot">·</span> Hack Brasil 2026</span><span>Demonstração com dados sintéticos</span></footer>
+  </main>
+  <dialog id="csv-dialog" aria-labelledby="csv-title">
+    <form id="csv-form"><div class="dialog-top"><div><div class="eyebrow">Turma de laboratório</div><h2 id="csv-title">Importar CSV</h2></div><button class="x" type="button" id="cancel-csv" aria-label="Fechar importação">×</button></div>
+      <p>Use identificadores fictícios no formato CASO-001. Informe dias de atraso, atividades pendentes e a barreira declarada.</p>
+      <label for="csv-content">Conteúdo do CSV sintético</label>
+      <textarea id="csv-content" rows="7" spellcheck="false" required placeholder="id,days,missed,barrier&#10;CASO-007,5,2,transporte"></textarea>
+      <p class="helper">Barreiras aceitas: transporte, horario ou nenhuma.</p><p class="error" id="csv-error" role="alert"></p>
+      <div class="dialog-actions"><button class="btn primary" type="submit">Importar casos</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "bridge-hackbrasil-2026-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/domain.test.mjs tests/api.test.mjs",
+    "example": "node examples/demo.mjs",
+    "example:http": "node examples/http.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

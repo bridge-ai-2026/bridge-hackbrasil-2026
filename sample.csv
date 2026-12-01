@@ -1,0 +1,7 @@
+id,days,missed,barrier
+CASO-001,14,3,transporte
+CASO-002,8,2,horario
+CASO-003,2,1,nenhuma
+CASO-004,11,3,horario
+CASO-005,5,1,transporte
+CASO-006,0,0,nenhuma
